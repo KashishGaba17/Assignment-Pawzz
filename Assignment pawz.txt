@@ -1,0 +1,55 @@
+Assignment 
+
+Ans 1. To make the listings accurate, scalable and auditable, I will focus on making the inputs standardised along with cleaning data efficiently and performance analysis and enhancement.
+Tools that I will be using are as follows:
+	1.	GOOGLE FORMS for the collection of data
+	2.	EXCEL: as a working tracker and checklist
+	3.	PYTHON: To clean messy and duplicate data
+	4.	MYSQL: to store clean structured data and to generate insights
+	5.	POWER BI : Finally, powerbi to make dashboards presenting insights and to track KPIs
+
+	◦	Required field and proof standards
+  Common required fields for all categories  are  PERSONAL DETAILS(name, gender, contact number, address, city), website/ social media,source etc.
+And proof standards include providing a solid proof which includes either their official website, social media page, or google maps listing.
+
+	◦	DATA PIPELINE STAGES
+I will manage this inside excel in which I will create a dropdown values( Submitted, Needs fix, ready, verified, published)
+I will also be adding additional columns such as missing fields,verified by, proof link etc.
+
+Then I will use python for all the cleaning which includes duplicates , missing values, extra spaces, standardisation etc.
+The incorrect addresses/ phone formats will also be handled here.
+
+	◦	HANDLING WHATSAPP MESSAGES and SCREENSHOTS
+I will copy the whatsapp information in the google sheet and also attach the screenshot as the proof link. 
+
+	◦	DASHBOARD AND KPIs
+I will create measures for total number of listings( submitted,verified and published seperately)
+I will create more kpis for average time taken in one listing to verify it , backlogs and also quality( for which source is most reliable and results in verified listings)
+
+
+Ans 2. Top red flags are as follows:
+	1.	Contact number: If the contact number is not of 10 digits or same phone number used across different businesses.
+	2.	Address: Fishy or incomplete address, no google maps link for the address, same address across various businesses 
+	3.	Social media: inactive social media, recently created social media with no activity, fake followers, no information on google, no reviews at all.
+
+	◦	Verification checklist
+My verification checklist  for vet clinic will include the following:
+Organisation/ business name
+Complete address
+Phone number 
+Services and customers rating
+Proof source( any one of all stated in above answer)
+
+	◦	Handling conflicts
+	1.	Contact business directly if its a loose edge on their end
+	2.	Check which business is verified and check proof source for both
+	3.	Check which one is actually listed on google
+	4.	If no solution found even after all this, I will mark it as unresolved
+
+	◦	Audit trail design
+In every listing that I store on my excle sheet I will make sure that who verified, verification date , proofs and changes are stored.
+
+	◦	Escalation rules
+I will reject if the company is spam, there is no company with such name or the contact nummber is fake.
+I will recheck if proof is not enough, same data in two businesses or data is missing.
+I will publish with warning if business is verified but there isn’t any formal registration or minimum to 0 reviews and social media presence but the business or community exists.
